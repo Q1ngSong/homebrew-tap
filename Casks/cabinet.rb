@@ -1,6 +1,6 @@
 cask "cabinet" do
-  version "1.3.0"
-  sha256 "033de95692dedb0e8b0a1eb3c019c9be0dd2596d2a354b80c0233ad591eb0930"
+  version "1.3.1"
+  sha256 "b541840642cb3e737521ac3b2645dd6b44777d73b0a64f97153ef152b984b9a8"
 
   url "https://github.com/Q1ngSong/Cabinet/releases/download/v#{version}/Cabinet_#{version}_arm64.dmg"
   name "Cabinet"
